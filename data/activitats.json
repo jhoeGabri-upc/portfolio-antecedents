@@ -1,0 +1,41 @@
+[
+    {
+        "id": "marshmallow",
+        "title": "Marshmallow Challenge",
+        "heading": "Marshmallow Challenge: aprendre a treballar en equip",
+        "description": "Treball en equip i resolució de problemes.",
+        "image": "assets/marshmallow.webp",
+        "imageAlt": "Infografia en castellà amb els materials, l’objectiu i les regles del Marshmallow Challenge",
+        "imageCaption": "Infografia il·lustrativa · no és un registre fotogràfic de l’activitat",
+        "content": "activitats/marshmallow.md",
+        "icon": "team",
+        "cardImage": "assets/marshmallow-card.webp",
+        "cardImageAlt": "Il·lustració del repte de construir una torre amb espaguetis"
+    },
+    {
+        "id": "rescat-informatic",
+        "title": "Rescat informàtic",
+        "heading": "Disseny d'una activitat d'ensenyament-aprenentatge: Rescat informàtic amb HWiNFO i NotebookLM",
+        "description": "Diagnosi de maquinari i ús crític de la IA.",
+        "image": "assets/hardware.webp",
+        "imageAlt": "Infografia de les cinc fases de l’activitat Rescat informàtic",
+        "imageCaption": "Infografia il·lustrativa · no és un registre fotogràfic de l’activitat",
+        "content": "activitats/rescat-informatic.md",
+        "icon": "hardware",
+        "cardImage": "assets/hardware-card.webp",
+        "cardImageAlt": "Il·lustració del treball cooperatiu amb HWiNFO i NotebookLM"
+    },
+    {
+        "id": "visita-escola-del-treball",
+        "title": "Visita a l’Institut Escola del Treball",
+        "heading": "Visita a l’Institut Escola del Treball: reflexió individual",
+        "description": "Metodologies actives, projectes interdisciplinaris i connexió amb el món laboral.",
+        "image": "assets/visita-escola-del-treball.webp",
+        "imageAlt": "Infografia il·lustrativa sobre una visita a l’Institut Escola del Treball",
+        "imageCaption": "Infografia il·lustrativa · no és un registre fotogràfic de l’activitat",
+        "content": "activitats/visita-escola-del-treball.md",
+        "icon": "school",
+        "cardImage": "assets/visita-card.webp",
+        "cardImageAlt": "Il·lustració de la visita a l’Escola del Treball"
+    }
+]
