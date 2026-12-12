@@ -46,14 +46,6 @@ python -m http.server 8000
 Obre http://localhost:8000/ o utilitza Live Server de VS Code. No obris
 `index.html` amb `file://`: el navegador pot bloquejar les peticions fetch.
 
-## Publicar a GitHub Pages
-
-Puja el contingut del ZIP a l'arrel del repositori existent (no el ZIP ni una
-carpeta contenidora). Mantén Pages a `main` / `(root)`. Pots eliminar els antics
-`style.css` i `script.js` de l'arrel: ara són a `css/` i `js/`.
-Els fitxers `marshmallow.html` i `rescat.html` són redireccions de compatibilitat.
-L'adreça pública del portfolio no canvia.
-
 ## Arquitectura
 
 - `components/`: capçalera i peu compartits.
@@ -64,11 +56,3 @@ L'adreça pública del portfolio no canvia.
 - `js/activitats.js`: catàleg i renderització.
 - `css/style.css`: estils comuns.
 - `assets/`: imatges; retrat personal i il·lustracions.
-
-## V6
-
-Tres activitats, infografies completes ampliables i navegació amb un únic enllaç Inici.
-El camp opcional `icon` admet `team`, `hardware` i `school`.
-
-Les targetes de la portada poden utilitzar `cardImage` i `cardImageAlt`
-(opcionals). La imatge `image` continua sent la infografia del detall i del catàleg.
